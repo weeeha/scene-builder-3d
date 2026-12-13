@@ -40,7 +40,11 @@
     "skill-creator@claude-plugins-official": false,
     "small-business@synced": false,
     "super-unslop@super-unslop-marketplace": false,
-    "vercel@claude-plugins-official": false
+    "vercel@claude-plugins-official": false,
+    "common-room@synced": false,
+    "cowork-plugin-management~g2@synced": false,
+    "kindle-reader@synced": false,
+    "seedance-prompt@synced": false
   },
   "skillOverrides": {
     "turbo-dev-analyze": "off",
@@ -64,5 +68,21 @@
     "app-ui-redux": "off",
     "app-ui-theming": "off"
   },
-  "disableClaudeAiConnectors": true
+  "disableClaudeAiConnectors": true,
+  "permissions": {
+    "deny": [
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c",
+      "mcp__2884e822-9da4-4bbc-8887-b6d7248eed27",
+      "mcp__5afa3e16-9a12-4527-8848-87e4238a0f9e",
+      "mcp__6f3301a3-1a62-42ac-b179-8e754514d334",
+      "mcp__b797a9de-8762-480b-ad57-c7ac42f5ffcc",
+      "mcp__c1d4196b-ad8e-4960-8c81-52aceb9285c1",
+      "mcp__cdd49d75-846a-4e71-8732-c1b64bf14230",
+      "mcp__db541f4b-9d9f-45c7-bf33-96080869f0e8",
+      "mcp__e39c773a-c2bc-4d1a-84ed-9503c67673fa",
+      "mcp__e441a4e4-290a-4f61-b06f-4698cfeaa0b9",
+      "mcp__e74df9b8-6f53-48bb-bbb1-7437de13252c",
+      "mcp__e93f4e6a-a72e-4052-977d-af04183026fd"
+    ]
+  }
 }
